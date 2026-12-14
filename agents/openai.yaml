@@ -1,0 +1,4 @@
+interface:
+  display_name: "XXD Panel 427"
+  short_description: "幽面图心：以主体表面微距铺底，将完整主体置于中央"
+  default_prompt: "Use $xxd-panel-427 to turn my photo into Surface Within artwork."

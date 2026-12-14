@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 427｜Surface Within: turns a photo into a vertical exhibition diptych: the upper half keeps its photographic look, while the lower half places a cutout of the whole subject at centre over a full-bleed macro enlargement of its own surface. A low-key dark field follows the photo's hues; a fine frame, light head margin and the subject's silhouette shape the boundary, while the subject crosses a large vertical title. One bright pastel marks the lettering and fine lines. Small notes sit by the frame, with widely spaced English lines above and below. The balanced layout carries a calm, profound mood; text may be in any language, with Chinese in simplified characters, and titles name a concrete object, action or place. Outputs PNG comparisons, design-only images or device wallpapers from a photo or folder. Use when the user invokes xxd-panel-427 or asks for a dark macro-surface exhibition montage from a photo.",
+  "short_description": "幽面图心：以主体表面微距铺底，将完整主体置于中央",
+  "zh-CN": {
+    "name": "幽面图心",
+    "tagline": "把主体表面的微距铺成底图，再将完整主体置于中央。",
+    "look": "上半保留照片的真实摄影风貌。下半以照片中的主体表面微距放大铺满底图，低调深色随照片色相变化；完整主体被精准抠出、缩小，置于中央。浅色天头、细线框和主体剪影组成起伏交界，主体穿过框内最大的竖排标题；框边有小字注释，顶部和底部各有一行疏排英文。字与细线使用一抹明亮粉彩，与深色底形成明暗对比。",
+    "traits": [
+      "主体表面微距底图",
+      "中央完整主体剪影",
+      "低调深色色场",
+      "细线框与竖排标题",
+      "粉彩字线对比"
+    ],
+    "good": [
+      "形状清楚的单个主体：一只猫、一朵花、一个人",
+      "有明显表面纹理的主体：果皮、木纹、贝壳",
+      "可用一个物件或地点命名的照片：窗、树、街道"
+    ],
+    "poor": [
+      "主体难以辨认或与背景混在一起的照片",
+      "需要保留多人关系或复杂全景的照片",
+      "要求明亮多彩底图或横排大段文字的设计"
+    ]
+  },
+  "en": {
+    "name": "Surface Within",
+    "tagline": "A macro detail of the subject fills the lower field behind its centred full cutout.",
+    "look": "The upper half keeps the photograph's true photographic look. Below, a macro enlargement of the subject's own surface fills the background in a low-key dark field whose hues follow the photo; the whole subject is cleanly cut out, reduced and placed at the centre. A light head margin, fine frame and the subject's silhouette form an undulating boundary, while the subject crosses the largest vertical title inside the frame. Small notes sit beside the frame, with a widely spaced English line at the top and foot. One bright pastel tone marks the type and fine lines against the dark field.",
+    "traits": [
+      "Full-bleed macro surface",
+      "Centred whole-subject cutout",
+      "Low-key dark field",
+      "Fine frame and vertical title",
+      "Pastel type and line contrast"
+    ],
+    "good": [
+      "A single subject with a clear shape: a cat, a flower, a person",
+      "Subjects with visible surface texture: fruit skin, wood grain, a shell",
+      "Photos that can be named by one object or place: a window, tree or street"
+    ],
+    "poor": [
+      "Photos where the subject is hard to distinguish from its background",
+      "Group interactions or complex panoramic scenes that must remain intact",
+      "Requests for a bright multicolour field or long horizontal text"
+    ]
+  },
+  "ja": {
+    "name": "表面の中景",
+    "tagline": "主体の表面を拡大した背景に、全体の切り抜きを中央に重ねます。",
+    "look": "上半分は写真らしい見え方を保ちます。下半分は、主体自身の表面をマクロ撮影のように拡大して全面に敷き、写真の色相に沿った暗く控えめな色場にします。主体全体をきれいに切り抜いて縮小し、中央に置きます。淡い天頭、細い枠線、主体のシルエットが波打つ境界をつくり、主体は枠内で最も大きい縦書きの題を横切ります。枠の脇に小さな注記を置き、上端と下端には字間を広く取った英語を一行ずつ添えます。文字と細線には明るいパステル色を一色使い、暗い背景と明暗をつけます。",
+    "traits": [
+      "表面のマクロ背景",
+      "中央の主体全体の切り抜き",
+      "暗く控えめな色場",
+      "細枠と縦書きの題",
+      "パステル色の文字と線"
+    ],
+    "good": [
+      "形がはっきりした一つの主体：猫、花、人",
+      "表面の質感が見えるもの：果皮、木目、貝殻",
+      "窓、木、通りなど一つの物や場所で表せる写真"
+    ],
+    "poor": [
+      "主体と背景の区別がつきにくい写真",
+      "複数人の関係や複雑な全景を残したい写真",
+      "明るく多色の背景や長い横書き文字を求めるデザイン"
+    ]
+  },
+  "ko": {
+    "name": "표면 속 장면",
+    "tagline": "주체 표면의 접사 배경 위에 전체 주체를 중앙에 배치합니다.",
+    "look": "위쪽 절반은 사진의 실제 촬영 느낌을 유지합니다. 아래쪽은 주체 표면을 접사처럼 확대해 화면 가득 깔고, 사진의 색조를 따른 차분하고 어두운 바탕으로 만듭니다. 주체 전체를 깔끔하게 따서 작게 줄인 뒤 중앙에 놓습니다. 밝은 머리 여백과 가는 테두리, 주체의 실루엣이 물결치는 경계를 이루며, 주체가 테두리 안에서 가장 큰 세로 제목을 가로지릅니다. 테두리 옆에는 작은 주석을 두고 위아래에는 자간을 넓힌 영어 한 줄씩을 배치합니다. 글자와 가는 선에는 밝은 파스텔 한 색을 써 어두운 바탕과 명도 차를 냅니다.",
+    "traits": [
+      "표면 접사 배경",
+      "중앙의 전체 주체 오려내기",
+      "차분한 어두운 색장",
+      "가는 테두리와 세로 제목",
+      "파스텔 글자와 선의 대비"
+    ],
+    "good": [
+      "형태가 분명한 단일 주체: 고양이, 꽃, 사람",
+      "표면 질감이 잘 보이는 대상: 과일 껍질, 나뭇결, 조개",
+      "창문, 나무, 거리처럼 하나의 사물이나 장소로 이름 붙일 수 있는 사진"
+    ],
+    "poor": [
+      "주체와 배경을 구분하기 어려운 사진",
+      "여러 사람의 관계나 복잡한 전경을 그대로 남겨야 하는 사진",
+      "밝고 다채로운 바탕이나 긴 가로 문구를 원하는 디자인"
+    ]
+  },
+  "ar": {
+    "name": "مشهد داخل السطح",
+    "tagline": "يكبّر سطح العنصر ليملأ الخلفية، ثم يضع العنصر كاملاً في الوسط.",
+    "look": "يحافظ النصف العلوي على مظهر الصورة الفوتوغرافي. أما النصف السفلي فيملؤه تكبير مقرّب لسطح العنصر نفسه، فوق حقل داكن هادئ تتبع ألوانه ألوان الصورة؛ ويُقتطع العنصر كاملاً بعناية ويُصغّر ويوضع في الوسط. يشكّل هامش فاتح في الأعلى وإطار رفيع ومحيط العنصر حداً متموجاً، فيما يمر العنصر فوق أكبر عنوان رأسي داخل الإطار. توضع ملاحظات صغيرة بمحاذاة الإطار، وسطر إنجليزي متباعد الحروف عند أعلى التصميم وآخر عند أسفله. ويُستخدم لون باستيل ساطع واحد للحروف والخطوط الرفيعة ليبرز على الخلفية الداكنة.",
+    "traits": [
+      "خلفية مكبرة لسطح العنصر",
+      "عنصر كامل مقتطع في الوسط",
+      "حقل داكن هادئ",
+      "إطار رفيع وعنوان رأسي",
+      "تباين الباستيل في الحروف والخطوط"
+    ],
+    "good": [
+      "عنصر واحد واضح الشكل: قطة أو زهرة أو شخص",
+      "عناصر ذات ملمس سطحي ظاهر: قشرة فاكهة أو خشب أو صدفة",
+      "صور يمكن تسميتها بشيء أو مكان واحد: نافذة أو شجرة أو شارع"
+    ],
+    "poor": [
+      "صور يصعب فيها تمييز العنصر عن الخلفية",
+      "صور تتطلب إبقاء تفاعل مجموعة أو مشهد بانورامي معقد",
+      "تصميمات تطلب خلفية زاهية متعددة الألوان أو نصاً أفقياً طويلاً"
+    ]
+  }
+}
